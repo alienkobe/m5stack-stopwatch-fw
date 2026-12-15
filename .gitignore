@@ -1,0 +1,13 @@
+# PlatformIO / VS Code
+.pio/
+.vscode/
+
+# 日志与临时文件
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 重复打包产物（源码与固件已在各包目录内）
+*.zip
